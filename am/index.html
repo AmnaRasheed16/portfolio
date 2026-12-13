@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amna Rasheed | Software Engineering Student & Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Amna Rasheed, Software Engineering student at UET Taxila. Full-stack development, databases, AI and GNSS projects.">
+    <meta name="author" content="Amna Rasheed">
+    <meta name="theme-color" content="#800000">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23800000'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='white'%3EA%3C/text%3E%3C/svg%3E">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                Amna<span>Rasheed</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="small-heading">HELLO, I'M</p>
+
+                <h1>Amna <span>Rasheed</span></h1>
+
+                <h2>I am a <span class="typed" id="typed"></span><span class="cursor">|</span></h2>
+
+                <p class="hero-text">
+                    Passionate Software Engineering student interested in
+                    full-stack development, databases, AI, and
+                    technology-driven solutions.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">
+                        View My Projects
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat"><strong data-count="3">0</strong><span>Projects</span></div>
+                    <div class="stat"><strong data-count="3.29" data-decimals="2">0</strong><span>CGPA</span></div>
+                    <div class="stat"><strong data-count="4">0</strong><span>Semester</span></div>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <div class="image-circle">
+                    <img src="profile.jpg"
+                        alt="Amna Rasheed profile picture"
+                        width="700" height="700">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+
+        <section id="about" class="section">
+
+            <div class="section-title">
+                <p>GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <h3>Software Engineering Student</h3>
+
+                    <p>
+                        I am a Software Engineering student at UET Taxila
+                        with an interest in building practical software
+                        solutions that combine modern development,
+                        databases, artificial intelligence and technology.
+                    </p>
+
+                    <p>
+                        Through academic and personal projects, I have
+                        developed experience in frontend development,
+                        backend development, database systems and
+                        software engineering concepts.
+                    </p>
+
+                </div>
+
+
+                <div class="education-card">
+
+                    <div class="card-icon">🎓</div>
+
+                    <div>
+                        <h3>Bachelor of Science in Software Engineering</h3>
+                        <p>UET Taxila</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Education Table (left cells = lightblue via --edu-cell-bg CSS variable) -->
+
+            <div class="sub-section">
+
+                <h3 class="sub-heading">Education History</h3>
+
+                <div class="edu-table-wrapper">
+
+                    <table class="edu-table">
+
+                        <thead>
+                            <tr>
+                                <th>Detail</th>
+                                <th>Information</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <!-- ── BS Software Engineering ── -->
+                            <tr class="edu-section-heading">
+                                <td colspan="2">BS Software Engineering</td>
+                            </tr>
+                            <tr>
+                                <td>Degree</td>
+                                <td>BS Software Engineering</td>
+                            </tr>
+                            <tr>
+                                <td>Institution</td>
+                                <td>University of Engineering and Technology (UET), Taxila</td>
+                            </tr>
+                            <tr>
+                                <td>Duration</td>
+                                <td>2024 – Present</td>
+                            </tr>
+                            <tr>
+                                <td>Semester</td>
+                                <td>4</td>
+                            </tr>
+                            <tr>
+                                <td>CGPA</td>
+                                <td>3.29 / 4.00</td>
+                            </tr>
+                            <tr>
+                                <td>Expected Graduation</td>
+                                <td>2028</td>
+                            </tr>
+
+                            <!-- ── FSc Pre-Engineering ── -->
+                            <tr class="edu-section-heading">
+                                <td colspan="2">FSc Pre-Engineering</td>
+                            </tr>
+                            <tr>
+                                <td>Degree</td>
+                                <td>FSc (Pre-Engineering)</td>
+                            </tr>
+                            <tr>
+                                <td>Institution</td>
+                                <td>APS Humayun Road, Rawalpindi</td>
+                            </tr>
+                            <tr>
+                                <td>Year</td>
+                                <td>2024</td>
+                            </tr>
+                            <tr>
+                                <td>Grade</td>
+                                <td>A</td>
+                            </tr>
+
+                            <!-- ── Matriculation ── -->
+                            <tr class="edu-section-heading">
+                                <td colspan="2">Matriculation</td>
+                            </tr>
+                            <tr>
+                                <td>Degree</td>
+                                <td>Secondary School Certificate (SSC)</td>
+                            </tr>
+                            <tr>
+                                <td>Institution</td>
+                                <td>APS Humayun Road, Rawalpindi</td>
+                            </tr>
+                            <tr>
+                                <td>Year</td>
+                                <td>2022</td>
+                            </tr>
+                            <tr>
+                                <td>Grade</td>
+                                <td>A</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- Interests -->
+
+            <div class="sub-section">
+
+                <h3 class="sub-heading">Areas of Interest</h3>
+
+                <div class="tags">
+
+                    <span>Full-Stack Development</span>
+                    <span>Database Systems</span>
+                    <span>Artificial Intelligence</span>
+                    <span>GNSS & Space Technology</span>
+                    <span>Software Engineering</span>
+                    <span>Graphic Design</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Skills -->
+
+            <div class="sub-section">
+
+                <h3 class="sub-heading">Technical Skills</h3>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>Programming</h3>
+
+                        <div class="skill-tags">
+                            <span>Java</span>
+                            <span>C++</span>
+                            <span>Python</span>
+                            <span>C</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+
+
+                    <div class="skill-card">
+                        <h3>Web Development</h3>
+
+                        <div class="skill-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>PHP</span>
+                            <span>React</span>
+                            <span>TypeScript</span>
+                        </div>
+                    </div>
+
+
+                    <div class="skill-card">
+                        <h3>Databases & Tools</h3>
+
+                        <div class="skill-tags">
+                            <span>MySQL</span>
+                            <span>Oracle</span>
+                            <span>Supabase</span>
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>StarUML</span>
+                            <span>Packet Tracer</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ═══════════════════════════════════════════════════
+                 STUDENT SKILL CARD
+                 i.   Class selector   → .student-skill-card
+                 ii.  ID Selector      → #skill-primary / secondary / tertiary
+                 iii. Border Radius    → 14px (--card-radius)
+                 iv.  Background Color → Alice Blue (#f0f8ff)
+                 v.   Hover Effect     → lift + scale + colour flip
+                 ═══════════════════════════════════════════════════ -->
+
+            <div class="student-skills-section">
+
+                <h3 class="sub-heading">My Student Skill Cards</h3>
+
+                <div class="student-skills-grid">
+
+                    <!-- Card 1 – ID: skill-primary (Class selector applied) -->
+                    <div class="student-skill-card" id="skill-primary">
+                        <span class="card-emoji">💻</span>
+                        <h3>Web Development</h3>
+                        <p>
+                            Building responsive websites with HTML, CSS, PHP
+                            and React. Comfortable with both frontend and
+                            backend layers.
+                        </p>
+                        <span class="level-badge">Intermediate</span>
+                    </div>
+
+                    <!-- Card 2 – ID: skill-secondary -->
+                    <div class="student-skill-card" id="skill-secondary">
+                        <span class="card-emoji">🗄️</span>
+                        <h3>Database Systems</h3>
+                        <p>
+                            Designing and querying relational databases using
+                            MySQL, Oracle, and Supabase with a focus on
+                            normalization and performance.
+                        </p>
+                        <span class="level-badge">Intermediate</span>
+                    </div>
+
+                    <!-- Card 3 – ID: skill-tertiary -->
+                    <div class="student-skill-card" id="skill-tertiary">
+                        <span class="card-emoji">🤖</span>
+                        <h3>Artificial Intelligence</h3>
+                        <p>
+                            Exploring machine learning concepts, AI APIs, and
+                            integrating intelligent features into real-world
+                            software applications.
+                        </p>
+                        <span class="level-badge">Beginner</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Superpowers -->
+
+            <div class="sub-section">
+
+                <h3 class="sub-heading">My Superpowers</h3>
+
+                <div class="superpowers">
+
+                    <div>💡 Problem Solving</div>
+                    <div>🗄️ Database Design</div>
+                    <div>⚙️ Backend Development</div>
+                    <div>💻 Frontend Development</div>
+                    <div>📚 Learning New Technologies</div>
+                    <div>🤝 Team Collaboration</div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Services -->
+
+            <div class="sub-section">
+
+                <h3 class="sub-heading">What I Can Do</h3>
+
+                <div class="services">
+
+                    <article class="service-card">
+                        <h3>Web Development</h3>
+                        <p>
+                            Building responsive and modern websites.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <h3>Backend Development</h3>
+                        <p>
+                            Developing APIs and backend functionality.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <h3>Database Design</h3>
+                        <p>
+                            Designing structured databases and CRUD systems.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <h3>UI Development</h3>
+                        <p>
+                            Creating clean and user-friendly interfaces.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <!-- Pricing -->
+
+            <div class="sub-section">
+
+                <h3 class="sub-heading">Services & Starting Prices</h3>
+
+                <div class="pricing">
+
+                    <div class="price-card">
+                        <h3>Web Development</h3>
+                        <p>Starting from</p>
+                        <strong>PKR 10,000</strong>
+                    </div>
+
+                    <div class="price-card">
+                        <h3>Backend / API</h3>
+                        <p>Starting from</p>
+                        <strong>PKR 8,000</strong>
+                    </div>
+
+                    <div class="price-card">
+                        <h3>Database Projects</h3>
+                        <p>Starting from</p>
+                        <strong>PKR 5,000</strong>
+                    </div>
+
+                    <div class="price-card">
+                        <h3>UI / Frontend</h3>
+                        <p>Starting from</p>
+                        <strong>PKR 7,000</strong>
+                    </div>
+
+                </div>
+
+                <p class="price-note">
+                    Prices are starting estimates and may vary depending
+                    on project requirements.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROJECTS SECTION ================= -->
+
+        <section id="projects" class="section projects-section">
+
+            <div class="section-title">
+                <p>MY WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+            </div>
+
+
+            <div class="projects-grid">
+
+
+                <!-- PharmaGuard -->
+
+                <article class="project-card">
+
+                    <div class="video-container">
+
+                        <iframe
+                            src="https://www.youtube.com/embed/qPWnXtopRpA"
+                            title="PharmaGuard AI Demo"
+                            loading="lazy"
+                            allowfullscreen>
+                        </iframe>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-number">01</span>
+
+                        <h3>PharmaGuard AI</h3>
+
+                        <p>
+                            An AI-powered pharmaceutical cold-chain route
+                            optimization and climate intelligence platform
+                            designed to help plan temperature-safe routes
+                            and monitor climate-related environmental risks.
+                        </p>
+
+                        <p class="role">
+                            <strong>Role:</strong> Full-Stack Developer
+                        </p>
+
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>React</span>
+                            <span>Leaflet</span>
+                            <span>OSRM</span>
+                            <span>FortyGuard API</span>
+                        </div>
+
+                        <div class="project-buttons">
+
+                            <a href="https://github.com/AmnaRasheed16/PharmGuard-AI"
+                                target="_blank" rel="noopener"
+                                class="project-btn">
+                                GitHub
+                            </a>
+
+                            <a href="https://youtu.be/qPWnXtopRpA"
+                                target="_blank" rel="noopener"
+                                class="project-btn outline-btn">
+                                Watch Demo
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- GNSS -->
+
+                <article class="project-card">
+
+                    <div class="project-image">
+
+                        <img src="image.png"
+                            alt="GNSS u-blox Dashboard screenshot"
+                            loading="lazy" class="zoomable">
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-number">02</span>
+
+                        <h3>GNSS u-blox Dashboard</h3>
+
+                        <p>
+                            A real-time GNSS monitoring dashboard for
+                            visualizing positioning, satellite information,
+                            signal data and navigation information from a
+                            u-blox ZED-F9P receiver.
+                        </p>
+
+                        <p class="role">
+                            <strong>Role:</strong> Frontend / Full-Stack Developer
+                        </p>
+
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Supabase</span>
+                            <span>u-blox ZED-F9P</span>
+                        </div>
+
+                        <div class="project-buttons">
+
+                            <a href="https://github.com/AmnaRasheed16"
+                                target="_blank" rel="noopener"
+                                class="project-btn">
+                                GitHub
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Electronic Voting -->
+
+                <article class="project-card">
+
+                    <div class="project-image">
+
+                        <img src="Screenshot 2026-06-08 223238.png"
+                            alt="Electronic Voting System screenshot"
+                            loading="lazy" class="zoomable">
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-number">03</span>
+
+                        <h3>Electronic Voting System</h3>
+
+                        <p>
+                            A database-based voting application developed
+                            to demonstrate voting workflows, data management
+                            and database integration.
+                        </p>
+
+                        <p class="role">
+                            <strong>Role:</strong> Developer
+                        </p>
+
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>SQL</span>
+                            <span>Database</span>
+                        </div>
+
+                        <div class="project-buttons">
+
+                            <a href="https://github.com/AmnaRasheed16"
+                                target="_blank" rel="noopener"
+                                class="project-btn">
+                                GitHub
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+
+        <section id="contact" class="section contact-section">
+
+            <div class="section-title">
+
+                <p>GET IN TOUCH</p>
+
+                <h2>Let's Work <span>Together</span></h2>
+
+            </div>
+
+
+            <div class="contact-container">
+
+
+                <!-- Contact Information -->
+
+                <div class="contact-info">
+
+                    <h3>Let's Connect</h3>
+
+                    <p>
+                        Have a project idea, internship opportunity,
+                        freelance requirement, or simply want to connect?
+                        Feel free to reach out.
+                    </p>
+
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">✉</div>
+
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:amna.517x@gmail.com">
+                                amna.517x@gmail.com
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">GH</div>
+
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/AmnaRasheed16"
+                                target="_blank" rel="noopener">
+                                github.com/AmnaRasheed16
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">in</div>
+
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/amna-rasheed-573535320"
+                                target="_blank" rel="noopener">
+                                linkedin.com/in/amna-rasheed-573535320
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Form -->
+
+                <div class="contact-form-container">
+
+                    <form id="contactForm" novalidate>
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="name">Name</label>
+
+                                <input type="text"
+                                    id="name"
+                                    placeholder="Your Name"
+                                    required>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+
+                                <input type="email"
+                                    id="email"
+                                    placeholder="Your Email"
+                                    required>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="subject">Subject</label>
+
+                            <input type="text"
+                                id="subject"
+                                placeholder="Subject"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="message">Message</label>
+
+                            <textarea id="message"
+                                rows="6"
+                                placeholder="Write your message..."
+                                required></textarea>
+
+                        </div>
+
+
+                        <button type="submit" class="submit-btn">
+                            Send Message
+                        </button>
+
+                        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>Amna<span>Rasheed</span></h3>
+
+            <p>
+                Software Engineering Student & Full-Stack Developer
+            </p>
+
+            <div class="footer-links">
+
+                <a href="https://github.com/AmnaRasheed16"
+                    target="_blank" rel="noopener">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/amna-rasheed-573535320"
+                    target="_blank" rel="noopener">
+                    LinkedIn
+                </a>
+
+                <a href="mailto:amna.517x@gmail.com">
+                    Email
+                </a>
+
+            </div>
+
+            <p class="copyright">
+                © <span id="year">2026</span> Amna Rasheed. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
+
+</body>
+
+</html>
